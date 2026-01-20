@@ -1,0 +1,166 @@
+{
+  "title": "Quem você seria em Breaking Bad?",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Algo deu muito errado. Qual é seu comportamento mais natural?",
+      "options": [
+        { "id": 1, "name": "Analiso tudo em silêncio. Alguém claramente vai pagar por isso.", "alias": "A" },
+        { "id": 2, "name": "Assumo o problema e fico remoendo cada decisão depois.", "alias": "B" },
+        { "id": 3, "name": "Resolvo com calma, sem chamar atenção.", "alias": "C" },
+        { "id": 4, "name": "Transformo o caos em uma boa conversa… e talvez um contrato.", "alias": "D" },
+        { "id": 5, "name": "Entro em pânico, mas tento fazer a coisa certa.", "alias": "E" },
+        { "id": 6, "name": "Dou risada. Problemas são oportunidades.", "alias": "F" },
+        { "id": 7, "name": "Mantenho a postura. Ninguém pode perceber.", "alias": "G" },
+        { "id": 8, "name": "Explodo de raiva imediatamente.", "alias": "H" },
+        { "id": 9, "name": "Penso em como sair disso vivo.", "alias": "I" }
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Em um grupo, as pessoas costumam te ver como:",
+      "options": [
+        { "id": 1, "name": "O cérebro por trás das decisões.", "alias": "A" },
+        { "id": 2, "name": "O que carrega tudo nas costas.", "alias": "B" },
+        { "id": 3, "name": "O confiável e silencioso.", "alias": "C" },
+        { "id": 4, "name": "O falante que sempre resolve algo.", "alias": "D" },
+        { "id": 5, "name": "O emocional do grupo.", "alias": "E" },
+        { "id": 6, "name": "O imprevisível.", "alias": "F" },
+        { "id": 7, "name": "O educado demais para ser sincero.", "alias": "G" },
+        { "id": 8, "name": "O explosivo.", "alias": "H" },
+        { "id": 9, "name": "O que claramente quer sair dali.", "alias": "I" }
+      ]
+    },
+    {
+      "id": 3,
+      "question": "Quando alguém te subestima, você:",
+      "options": [
+        { "id": 1, "name": "Prova que foi um erro grave.", "alias": "A" },
+        { "id": 2, "name": "Guarda isso e se corrói por dentro.", "alias": "B" },
+        { "id": 3, "name": "Ignora completamente.", "alias": "C" },
+        { "id": 4, "name": "Usa isso como vantagem depois.", "alias": "D" },
+        { "id": 5, "name": "Se sente mal, mas segue em frente.", "alias": "E" },
+        { "id": 6, "name": "Brinca com a situação.", "alias": "F" },
+        { "id": 7, "name": "Sorriso no rosto, vingança em andamento.", "alias": "G" },
+        { "id": 8, "name": "Perde a paciência.", "alias": "H" },
+        { "id": 9, "name": "Finge que não percebeu.", "alias": "I" }
+      ]
+    },
+    {
+      "id": 4,
+      "question": "Seu maior medo é:",
+      "options": [
+        { "id": 1, "name": "Ser irrelevante.", "alias": "A" },
+        { "id": 2, "name": "Perder o controle.", "alias": "B" },
+        { "id": 3, "name": "Falhar com quem confia em você.", "alias": "C" },
+        { "id": 4, "name": "Ficar sem saída.", "alias": "D" },
+        { "id": 5, "name": "Machucar alguém inocente.", "alias": "E" },
+        { "id": 6, "name": "Ser entediado.", "alias": "F" },
+        { "id": 7, "name": "Que descubram quem você realmente é.", "alias": "G" },
+        { "id": 8, "name": "Ser desrespeitado.", "alias": "H" },
+        { "id": 9, "name": "Não conseguir escapar.", "alias": "I" }
+      ]
+    },
+    {
+      "id": 5,
+      "question": "Como você prefere resolver conflitos?",
+      "options": [
+        { "id": 1, "name": "Com inteligência e domínio.", "alias": "A" },
+        { "id": 2, "name": "Tentando consertar tudo.", "alias": "B" },
+        { "id": 3, "name": "De forma direta.", "alias": "C" },
+        { "id": 4, "name": "Com palavras bem escolhidas.", "alias": "D" },
+        { "id": 5, "name": "Evitando ao máximo.", "alias": "E" },
+        { "id": 6, "name": "Com diversão.", "alias": "F" },
+        { "id": 7, "name": "Com planejamento absoluto.", "alias": "G" },
+        { "id": 8, "name": "Na força.", "alias": "H" },
+        { "id": 9, "name": "Do jeito mais discreto possível.", "alias": "I" }
+      ]
+    },
+    {
+      "id": 6,
+      "question": "Se algo sair do plano:",
+      "options": [
+        { "id": 1, "name": "O plano muda.", "alias": "A" },
+        { "id": 2, "name": "Entro em desespero interno.", "alias": "B" },
+        { "id": 3, "name": "Improviso com calma.", "alias": "C" },
+        { "id": 4, "name": "Dou um jeito de parecer intencional.", "alias": "D" },
+        { "id": 5, "name": "Peço desculpa.", "alias": "E" },
+        { "id": 6, "name": "Me adapto rápido.", "alias": "F" },
+        { "id": 7, "name": "Já havia um plano B.", "alias": "G" },
+        { "id": 8, "name": "Alguém vai pagar.", "alias": "H" },
+        { "id": 9, "name": "Tento sumir.", "alias": "I" }
+      ]
+    },
+    {
+      "id": 7,
+      "question": "Você se considera uma pessoa:",
+      "options": [
+        { "id": 1, "name": "Orgulhosa.", "alias": "A" },
+        { "id": 2, "name": "Sobrecarregada.", "alias": "B" },
+        { "id": 3, "name": "Prática.", "alias": "C" },
+        { "id": 4, "name": "Esperta.", "alias": "D" },
+        { "id": 5, "name": "Sensível.", "alias": "E" },
+        { "id": 6, "name": "Audaciosa.", "alias": "F" },
+        { "id": 7, "name": "Calculista.", "alias": "G" },
+        { "id": 8, "name": "Temperamental.", "alias": "H" },
+        { "id": 9, "name": "Cautelosa.", "alias": "I" }
+      ]
+    },
+    {
+      "id": 8,
+      "question": "Qual dessas frases mais parece algo que você diria?",
+      "options": [
+        { "id": 1, "name": "Eu sou o perigo.", "alias": "A" },
+        { "id": 2, "name": "Estou fazendo isso pela família.", "alias": "B" },
+        { "id": 3, "name": "Faça direito ou não faça.", "alias": "C" },
+        { "id": 4, "name": "Confia em mim.", "alias": "D" },
+        { "id": 5, "name": "Desculpa, cara.", "alias": "E" },
+        { "id": 6, "name": "Relaxa.", "alias": "F" },
+        { "id": 7, "name": "Tudo está sob controle.", "alias": "G" },
+        { "id": 8, "name": "DING DING DING.", "alias": "H" },
+        { "id": 9, "name": "Isso não era pra acontecer.", "alias": "I" }
+      ]
+    },
+    {
+      "id": 9,
+      "question": "Você prefere ser lembrado como:",
+      "options": [
+        { "id": 1, "name": "Um gênio.", "alias": "A" },
+        { "id": 2, "name": "Um pai/mãe dedicado.", "alias": "B" },
+        { "id": 3, "name": "Um profissional.", "alias": "C" },
+        { "id": 4, "name": "Um sobrevivente.", "alias": "D" },
+        { "id": 5, "name": "Uma boa pessoa.", "alias": "E" },
+        { "id": 6, "name": "Uma lenda.", "alias": "F" },
+        { "id": 7, "name": "Um estrategista perfeito.", "alias": "G" },
+        { "id": 8, "name": "Um nome temido.", "alias": "H" },
+        { "id": 9, "name": "Alguém que tentou sair.", "alias": "I" }
+      ]
+    },
+    {
+      "id": 10,
+      "question": "No fundo, você busca:",
+      "options": [
+        { "id": 1, "name": "Poder.", "alias": "A" },
+        { "id": 2, "name": "Justificativa.", "alias": "B" },
+        { "id": 3, "name": "Estabilidade.", "alias": "C" },
+        { "id": 4, "name": "Liberdade.", "alias": "D" },
+        { "id": 5, "name": "Aceitação.", "alias": "E" },
+        { "id": 6, "name": "Diversão.", "alias": "F" },
+        { "id": 7, "name": "Controle.", "alias": "G" },
+        { "id": 8, "name": "Respeito.", "alias": "H" },
+        { "id": 9, "name": "Sobrevivência.", "alias": "I" }
+      ]
+    }
+  ],
+  "results": {
+    "A": { "title": "Você seria Heisenberg: brilhante, orgulhoso e perigoso.", "image": "heisenberg-1.jpg" },
+    "B": { "title": "Você seria Walter White: alguém comum levado longe demais.", "image": "walter-2.webp" },
+    "C": { "title": "Você seria Mike Ehrmantraut: poucas palavras, máxima eficiência.", "image": "mike.jpeg" },
+    "D": { "title": "Você seria Saul Goodman: sempre há uma saída.", "image": "saul.avif" },
+    "E": { "title": "Você seria Jesse Pinkman: coração grande, mundo cruel.", "image": "jesse.webp" },
+    "F": { "title": "Você seria Lalo Salamanca: carisma e caos.", "image": "lalo.webp" },
+    "G": { "title": "Você seria Gustavo Fring: controle absoluto por trás de um sorriso.", "image": "mrFring.jpg" },
+    "H": { "title": "Você seria Don Hector Salamanca: respeito pelo medo.", "image": "donHector.webp" },
+    "I": { "title": "Você seria Nacho Varga: preso entre escolhas e sobrevivência.", "image": "nacho.webp" }
+  }
+}
